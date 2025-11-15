@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign up — Front-end Resources, Responsive CSS Tips & UI Patterns</title>
+    <meta name="description" content="Sign up to get responsive CSS tips, front-end developer resources, UI/UX design patterns, and free templates. Mobile-friendly form, accessible and fast-loading.">
+    <meta name="keywords" content="responsive CSS form, front-end developer newsletter, UI design patterns, web development resources, mobile friendly form, accessibility, CSS templates">
+        <meta name="author" content="Rohan Jadav">
+        <meta name="theme-color" content="#4A5568">
+        <link rel="canonical" href="get.html">
+        <link rel="icon" href="shirt.jpg" type="image/jpeg">
+        <!-- Tailwind Play CDN for quick prototyping (replace with a built stylesheet for production) -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <!-- Load a readable web font and project stylesheet -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <!-- Structured data for the signup/contact page -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "ContactPage",
+            "name": "Front-end Newsletter Signup",
+            "description": "Sign up for latest trends, design patterns, and fashion tips.",
+        }</script>
+</head>
+<body class="min-h-screen flex items-center justify-center  p-6" style="background-image: url('cover.jpg'); background-size: cover; background-position: center;">
+    <main class="w-full max-w-lg">
+        <a href="index.html" class="inline-block mb-6 text-sky-700 hover:underline">&larr; Back</a>
+
+        <section class="form-wrapper bg-white/30 backdrop-blur-lg border border-white/20 bg-gray/55 rounded-lg shadow-lg p-6 text-gray-900 ">
+            <div class="text-center space-y-2">
+                <img src="logo.jpg" alt="Site logo" class="header-img   mx-auto mb-4  hover:scale-105 transition-transform duration-300 ">
+                <h1 class="text-2xl font-semibold">Get Best Clothing & improve your wardrobe</h1>
+                <p class="text-sm text-white/80 mt-2">Subscribe to receive the Latest patterns, Fashion guides and resources.</p>
+            </div>
+
+            <form id="signupForm" action="Homepage.html" method="get" class="signup-form mt-6" novalidate>
+                <div class="field">
+                    <label for="name" class="sr-only">Full name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required placeholder="Full name"
+                                 class="input" aria-label="Full name">
+                </div>
+
+                <div class="field">
+                    <label for="email" class="sr-only">Email address</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"
+                                 class="input" aria-label="Email address">
+                </div>
+
+                <input type="hidden" name="source" value="signup-getpage">
+
+                <div class="actions">
+                    <input type="hidden" name="source" value="signup-postpage">
+                    <button type="submit" class="btn-primary bg-sky-700 hover:bg-sky-800  hover:focus:ring-2 hover:focus:ring-sky-500" aria-label="Subscribe">
+                        <a href="Homepage.html">Subscribe</a></button>
+                    <a href="#" class="help-link text-white/95">Need help?</a>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

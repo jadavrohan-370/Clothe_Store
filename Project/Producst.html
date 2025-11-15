@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+
+    <title>Products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="bg-white">
+      <header class="relative text-white">
+        <div class="w-full max-w-5xl mx-auto flex items-center justify-between p-4 ">
+
+            <a href="index.html" class="absolute left-4 top-2 md:left-6 md:top-4 lg:left-8 lg:top-1 z-50" aria-label="JR's Clothing - Home">
+
+                <img src="logo.jpg" alt="JR's Clothing logo" class="w-20 h-20  md:w-28 md:h-28 lg:w-36 lg:h-36 rounded-full border-2 border-white shadow-md hover:scale-105 transition duration 500 hover:shadow-lg">
+            </a>
+
+            
+            <nav aria-label="Primary navigation" class="absolute left-1/2 top-6 md:top-6 transform -translate-x-1/2 z-50">
+                <ul class="flex items-center gap-6 md:gap-8 lg:gap-10">
+                    <li><a href="Homepage.html" class="text-xl font-medium text-black hover:font-semibold hover:scale-105 transition duration-200 ">Home</a></li>
+                    <li><a href="Producst.html" class="text-xl font-medium text-black hover:font-semibold hover:scale-105 transition duration-200 ">Products</a></li>
+                    <li><a href="Homepage.html#about" class="text-xl font-medium text-black hover:font-semibold hover:scale-105 transition duration-200 ">Profile</a></li>
+                    <li><a href="Homepage.html#contact" class="text-xl font-medium text-black hover:font-semibold hover:scale-105 transition duration-200 ">Contact</a></li>
+                                         </ul>               
+            </nav>
+        </div>
+    </header>
+
+        
+    <div class="border-gray-200  bg-Zinc-500 border-2 rounded-full py-4 mt-32">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="showCategory('men')" class="category-btn px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:bg-blue-600 hover:text-white bg-white text-gray-800 shadow-md hover:scale-105">Men</button>
+                <button onclick="showCategory('women')" class="category-btn px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:bg-pink-600 hover:text-white bg-white text-gray-800 shadow-md hover:scale-105">Women</button>
+                <button onclick="showCategory('kids')" class="category-btn px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:bg-green-600 hover:text-white bg-white text-gray-800 shadow-md hover:scale-105">Kids</button>
+                <button onclick="showCategory('accessories')" class="category-btn px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:bg-purple-600 hover:text-white bg-white text-gray-800 shadow-md hover:scale-105">Accessories</button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="men" class="category-section container mx-auto px-4 py-16">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Men's Collection</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990" alt="Men's T-Shirt" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Classic T-Shirt</h3>
+                    <p class="text-gray-600 mb-4">Premium cotton blend comfort</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$29.99</span>
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transform transition duration-300 hover:scale-105">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_6c94f6f1-8a07-40f1-8f7a-5f32a0ff9799.jpg?v=1743676171&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://wearoldmoney.com/cdn/shop/files/main-image-4.jpg?v=1704989778&width=1946" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-2xl hover:scale-105 border-2 border-gray-200">
+            <img src="https://thehamptons.in/cdn/shop/files/06_5abeabc5-3d4e-47ad-876e-225f088cf7e0.jpg?v=1744102803&width=2333" alt="Men's T-Shirt" class="w-full h-64 object-cover ">
+            <div class="p-6">
+<h3 class="text-gray-800 mb-2 text-xl font-semibold">
+                Classic Polo T-shirts
+            </h3>
+            <p class="text-gray-600 mb-4"> Premium cotton blend comfort</p>
+            <div class="flex items-center justify-between">
+                <span class="text-2xl font-bold text-gray-900">$55.21</span>
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700
+                transform transition duration-300 hover:scale-105">
+            Buy Now
+        </button>
+                </div>
+
+
+            </div>
+            
+          </div>
+          
+        </div>
+    </div>
+
+    <!-- Women's Section -->
+    <div id="women" class="category-section container mx-auto px-4 py-16 hidden">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Women's Collection</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$49.99</span>
+                        <button class="bg-pink-600 text-white px-6 py-2 rounded-full hover:bg-pink-700 transform transition duration-300 hover:scale-105">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Add more women's products here -->
+             <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$49.99</span>
+                        <button class="bg-pink-600 text-white px-6 py-2 rounded-full hover:bg-pink-700 transform transition duration-300 hover:scale-105">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1525845859779-54d477ff291f" alt="Women's Dress" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Summer Dress</h3>
+                    <p class="text-gray-600 mb-4">Light and elegant design</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$99.32</span>
+                            <button class="bg-pink-500 text-white px-6 py-2 rounded-full hover:bg-pink-700
+                            transform transition duration-300 hover:scale-105">
+                            buy now
+
+                            </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kids' Section -->
+    <div id="kids" class="category-section container mx-auto px-4 py-16 hidden">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Kids' Collection</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af" alt="Kids' Outfit" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Playful Set</h3>
+                    <p class="text-gray-600 mb-4">Comfortable and durable</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$39.99</span>
+                        <button class="bg-green-600 text-white px-6 py-2 rounded-full hover:bg-green-700 transform transition duration-300 hover:scale-105">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Add more kids' products here -->
+        </div>
+    </div>
+
+    <!-- Accessories Section -->
+    <div id="accessories" class="category-section container mx-auto px-4 py-16 hidden">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Accessories Collection</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition duration-300 hover:shadow-xl hover:scale-105">
+                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49" alt="Watch" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Classic Watch</h3>
+                    <p class="text-gray-600 mb-4">Elegant timepiece</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-2xl font-bold text-gray-900">$89.99</span>
+                        <button class="bg-purple-600 text-white px-6 py-2 rounded-full hover:bg-purple-700 transform transition duration-300 hover:scale-105">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Add more accessories here -->
+        </div>
+    </div>
+
+    <script>
+        function showCategory(category) {
+            // Hide all category sections
+            document.querySelectorAll('.category-section').forEach(section => {
+                section.classList.add('hidden');
+            });
+            
+            // Show the selected category
+            document.getElementById(category).classList.remove('hidden');
+        }
+    </script>
+    
+</body>
+</html>
